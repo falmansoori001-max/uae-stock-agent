@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:18:38.845384+00:00",
+  "updated_at": "2026-12-03T15:18:06.133295+00:00",
   "source": "Yahoo Finance public market pages via yfinance (unofficial)",
   "note_ar": "شغّل تحديث البيانات من GitHub Actions. قد لا تتوفر بعض المؤشرات أو الرموز.",
   "stocks": [
@@ -32,7 +32,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "مصرف أبوظبي الإسلامي",
-      "data_timestamp": "2026-12-02T11:18:10.740079+00:00",
+      "data_timestamp": "2026-12-03T15:17:35.072175+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -65,7 +65,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "إي آند",
-      "data_timestamp": "2026-12-02T11:18:11.772442+00:00",
+      "data_timestamp": "2026-12-03T15:17:36.243175+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -98,7 +98,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "أدنوك للغاز",
-      "data_timestamp": "2026-12-02T11:18:12.815189+00:00",
+      "data_timestamp": "2026-12-03T15:17:37.363417+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -131,7 +131,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "أدنوك للحفر",
-      "data_timestamp": "2026-12-02T11:18:13.849409+00:00",
+      "data_timestamp": "2026-12-03T15:17:38.456223+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -164,7 +164,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "أدنوك للإمداد والخدمات",
-      "data_timestamp": "2026-12-02T11:18:14.881361+00:00",
+      "data_timestamp": "2026-12-03T15:17:39.554735+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -197,7 +197,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "مجموعة موانئ أبوظبي",
-      "data_timestamp": "2026-12-02T11:18:15.915792+00:00",
+      "data_timestamp": "2026-12-03T15:17:40.780961+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -230,7 +230,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "بروج",
-      "data_timestamp": "2026-12-02T11:18:16.970876+00:00",
+      "data_timestamp": "2026-12-03T15:17:41.915403+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -263,7 +263,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "برجيل القابضة",
-      "data_timestamp": "2026-12-02T11:18:18.006627+00:00",
+      "data_timestamp": "2026-12-03T15:17:43.295075+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -296,7 +296,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "فيرتيغلوب",
-      "data_timestamp": "2026-12-02T11:18:19.190652+00:00",
+      "data_timestamp": "2026-12-03T15:17:44.529733+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -329,7 +329,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "لولو للتجزئة",
-      "data_timestamp": "2026-12-02T11:18:20.279285+00:00",
+      "data_timestamp": "2026-12-03T15:17:45.630258+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -362,7 +362,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "إن إم دي سي إنرجي",
-      "data_timestamp": "2026-12-02T11:18:21.327976+00:00",
+      "data_timestamp": "2026-12-03T15:17:46.771974+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -395,7 +395,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "بيورهيلث",
-      "data_timestamp": "2026-12-02T11:18:22.356410+00:00",
+      "data_timestamp": "2026-12-03T15:17:47.991505+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -428,7 +428,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "سبيس 42",
-      "data_timestamp": "2026-12-02T11:18:23.389988+00:00",
+      "data_timestamp": "2026-12-03T15:17:49.019364+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -461,7 +461,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "طاقة",
-      "data_timestamp": "2026-12-02T11:18:24.571213+00:00",
+      "data_timestamp": "2026-12-03T15:17:50.232082+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -494,7 +494,7 @@
       "fair_value": 9.502565788305505,
       "margin_of_safety": -53.64271424427011,
       "company_name": "Emirates Integrated Telecommunications Company PJSC",
-      "data_timestamp": "2026-12-02T11:18:25.356407+00:00",
+      "data_timestamp": "2026-12-03T15:17:51.093447+00:00",
       "score": 46,
       "recommendation": "تجنب / تخفيض"
     },
@@ -527,7 +527,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "أدنوك للتوزيع",
-      "data_timestamp": "2026-12-02T11:18:26.388136+00:00",
+      "data_timestamp": "2026-12-03T15:17:52.109579+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -560,7 +560,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "أغذية",
-      "data_timestamp": "2026-12-02T11:18:27.416056+00:00",
+      "data_timestamp": "2026-12-03T15:17:53.270692+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -593,7 +593,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "إمستيل",
-      "data_timestamp": "2026-12-02T11:18:28.445759+00:00",
+      "data_timestamp": "2026-12-03T15:17:54.400032+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -626,7 +626,7 @@
       "fair_value": 0.8805189868347401,
       "margin_of_safety": 34.58403411940209,
       "company_name": "Dubai Islamic Insurance & Reinsurance Co. (Aman) (P.J.S.C)",
-      "data_timestamp": "2026-12-02T11:18:29.216828+00:00",
+      "data_timestamp": "2026-12-03T15:17:55.148078+00:00",
       "score": 63,
       "recommendation": "مراقبة"
     },
@@ -659,7 +659,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "أبيكس للاستثمار",
-      "data_timestamp": "2026-12-02T11:18:30.294506+00:00",
+      "data_timestamp": "2026-12-03T15:17:56.427844+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -692,7 +692,7 @@
       "fair_value": 24.87620647007522,
       "margin_of_safety": 44.04291499692675,
       "company_name": "Emaar Properties PJSC",
-      "data_timestamp": "2026-12-02T11:18:31.082653+00:00",
+      "data_timestamp": "2026-12-03T15:17:57.246785+00:00",
       "score": 84,
       "recommendation": "شراء تدريجي"
     },
@@ -725,7 +725,7 @@
       "fair_value": 2.56915633591175,
       "margin_of_safety": -134.318165689345,
       "company_name": "Salik Company P.J.S.C.",
-      "data_timestamp": "2026-12-02T11:18:31.835123+00:00",
+      "data_timestamp": "2026-12-03T15:17:58.001510+00:00",
       "score": 46,
       "recommendation": "تجنب / تخفيض"
     },
@@ -758,7 +758,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "الإمارات دبي الوطني",
-      "data_timestamp": "2026-12-02T11:18:33.080919+00:00",
+      "data_timestamp": "2026-12-03T15:17:59.441134+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -791,7 +791,7 @@
       "fair_value": 11.141126828389078,
       "margin_of_safety": 13.114713178436604,
       "company_name": "Dubai Islamic Bank P.J.S.C.",
-      "data_timestamp": "2026-12-02T11:18:33.855015+00:00",
+      "data_timestamp": "2026-12-03T15:18:00.221523+00:00",
       "score": 46,
       "recommendation": "تجنب / تخفيض"
     },
@@ -824,7 +824,7 @@
       "fair_value": 2.5881722805852476,
       "margin_of_safety": -12.820928572023735,
       "company_name": "Dubai Electricity and Water Authority (PJSC)",
-      "data_timestamp": "2026-12-02T11:18:34.629239+00:00",
+      "data_timestamp": "2026-12-03T15:18:01.192086+00:00",
       "score": 48,
       "recommendation": "تجنب / تخفيض"
     },
@@ -857,7 +857,7 @@
       "fair_value": 3.1128066525535387,
       "margin_of_safety": -113.95482416283649,
       "company_name": "Parkin Company P.J.S.C.",
-      "data_timestamp": "2026-12-02T11:18:35.391603+00:00",
+      "data_timestamp": "2026-12-03T15:18:01.956038+00:00",
       "score": 54,
       "recommendation": "مراقبة"
     },
@@ -890,7 +890,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "الدار العقارية",
-      "data_timestamp": "2026-12-02T11:18:36.420873+00:00",
+      "data_timestamp": "2026-12-03T15:18:03.088885+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -923,7 +923,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "بنك أبوظبي الأول",
-      "data_timestamp": "2026-12-02T11:18:37.463369+00:00",
+      "data_timestamp": "2026-12-03T15:18:04.319201+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     },
@@ -956,7 +956,7 @@
       "fair_value": null,
       "margin_of_safety": null,
       "company_name": "بنك أبوظبي التجاري",
-      "data_timestamp": "2026-12-02T11:18:38.495151+00:00",
+      "data_timestamp": "2026-12-03T15:18:05.783081+00:00",
       "score": null,
       "recommendation": "غير متوفر"
     }
